@@ -451,7 +451,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 
 | | | |
 |---|---|---|
-| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) |  |  |
+| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | Loopixel Sprite Importer & Halo Cleaner ([link](https://github.com/zane-labs/loopixel-importers)) |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
