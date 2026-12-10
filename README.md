@@ -535,6 +535,8 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Big collection of clean CC0 models ([link](https://www.thebasemesh.com/)) | An open music encyclopedia ([link](https://musicbrainz.org/)) | 50+ packs with 1000's of sounds, free to download and use CC0 ([link](https://signaturesounds.org/)) |
 | Open source icons ([link](https://icon-sets.iconify.design/)) | Online procedural tree generator ([link](https://www.eztree.dev/)) | A curated collection of free and paid 3D resources ([link](https://github.com/devanshutak25/3d-resources)) |
 
+| Free coin pickup sound effect generator in the browser, WAV download ([link](https://small-signal-audio.pages.dev/free/coin-sound-effect/)) |  |  |
+
 **[⬆ back to top ⬆](#Contents)**
 <br>
 
