@@ -707,6 +707,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Why (and how) you should stay fit and healthy as a game developer ([link](https://covyne.medium.com/why-and-how-you-should-stay-fit-and-healthy-as-a-game-developer-e0eb34df6d91)) | How to survive as an indie developer in mobile games ([link](https://medium.com/@bartbonte/how-to-survive-as-an-indie-developer-in-mobile-games-bf493347e72f)) | Jonathan Blow on advice for Indie Game Developers ([youtube](https://www.youtube.com/watch?v=S1pP8mQNBLg)) |
 | Game maker toolkit notebook ([link](https://docs.google.com/document/d/1rDIupep9HG7u6rcsQBHnJ2v1J3TL9ZjpfRrM3OME9Xs/edit#heading=h.voxo5dmq0oth)) | A collection of useful links ([link](https://github.com/TheGabmeister/resources)) |  |
 
+| GTA Cheats 6 — searchable Grand Theft Auto cheat code and gameplay reference ([link](https://gtacheats6.com/)) | | |
 **[⬆ back to top ⬆](#Contents)**
 <br>
 
