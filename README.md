@@ -658,7 +658,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Tethras ([link](https://www.tethras.com/)) | LocalHeroes ([link](http://www.local-heroes.com/)) | VoiceBunny ([link](https://voicebunny.com)) |
 | Polyglot Project ([link](https://docs.google.com/spreadsheets/d/17f0dQawb-s_Fd7DHgmVvJoEGDMH_yoSd8EYigrb0zmM)) | Chinese mobile app UI trends ([link](http://dangrover.com/blog/2014/12/01/chinese-mobile-app-ui-trends.html)) | Top 100 countries by game revenues ([link](http://www.newzoo.com/free/rankings/top-100-countries-by-game-revenues/)) |
 | How to succeed in the west ([link](http://www.slideshare.net/DavidPChiu/how-to-succeed-in-the-west-stats-best-practices-and-common-mistakes-for-f2p-core-games-kongregate-f2p-monetization-presentation-chinajoy-wmgc-2014)) | A step-by-step guide to game localization ([link](https://www.gamedev.net/tutorials/business/production-and-management/a-step-by-step-guide-to-game-localization-r5627/)) | On translating Portal (and other games) ([link](https://medium.com/@shaigreenbergtm/on-translating-portal-and-other-games-fa146a514484)) |
-| Localizing Unity games as an indie dev ([link](https://www.bjmalicoat.com/projects/localizingunitygames)) |  |  |
+| Localizing Unity games as an indie dev ([link](https://www.bjmalicoat.com/projects/localizingunitygames)) | Locale Proof JSON placeholder check ([link](https://github.com/vova12345678910/locale-proof-game-string-check)) |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
