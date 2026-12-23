@@ -451,7 +451,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 
 | | | |
 |---|---|---|
-| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) |  |  |
+| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | FreeUI 9-Slice HUD Frame Guide & Practice SVG ([link](https://freeui.net/guides/sliced-frame/)) | Nine-Slice UI Margins Reference & Validator (MIT) ([link](https://github.com/kodaforge/nine-slice-ui-margins)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
