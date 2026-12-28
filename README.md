@@ -468,6 +468,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Xenko ([link](http://xenko.com/)) | HaxeFlixel ([link](http://haxeflixel.com/)) | GDevelop ([link](http://compilgames.net/)) |
 | Superpowers ([link](http://superpowers-html5.com/index.en.html)) | Defold ([link](http://www.defold.com/)) | Urho3D ([link](http://urho3d.github.io/)) |
 | SFML ([link](http://www.sfml-dev.org/)) | BGFX, graphics API agnostic ([link](https://github.com/bkaradzic/bgfx)) | Diligent ([link](https://github.com/DiligentGraphics/DiligentEngine)) |
+| Brakvo creates, not loads: ES/EN, 1,506 libraries, character 0.066MB ([link](https://brakvo.pages.dev/)) | | |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
