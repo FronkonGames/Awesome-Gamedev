@@ -459,6 +459,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | | | |
 |---|---|---|
 | Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | Godot-MCP, open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#) ([link](https://github.com/IvanMurzak/Godot-MCP)) |  |
+| Fix wrong-way glTF animations in Godot 4.8 ([link](https://godotawesome.com/godot-gltf-rotation-import-optimizer/)) | | |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
