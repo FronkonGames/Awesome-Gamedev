@@ -87,6 +87,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Step-by-Step guide to 3D scanning objects at home ([link](https://80.lv/articles/step-by-step-guide-to-3d-scanning-objects-at-home/)) | Scene setup for art direction ([link](https://charlesboury.fr/articles/scene-setup-for-art-direction.html)) | A guide for aspiring artists: important skills & things to avoid ([link](https://80.lv/articles/a-guide-for-aspiring-artists-important-skills-things-to-avoid/)) |
 | Art direction: Mastering Foundations ([link](https://www.artstation.com/artwork/AZawX5)) | Easy color theory ([youtube](https://www.youtube.com/watch?v=Qe_m7PdQH2U)) | A large collection of bitmap fonts demoscenes ([link](https://github.com/ianhan/BitmapFonts/)) |
 | Step by step environment creation breakdown in Unity ([link](https://medium.com/@sinitsyndev/step-by-step-environment-creation-breakdown-in-unity-4073f1a73125)) | Making graphics like it's 1993 ([link](https://staniks.github.io/articles/catlantean-3d-blog-1/)) | A catalogue of named colors ([link](https://storiedcolors.com/browse/)) |
+| The Spriters Resource, huge archive of game sprites for reference ([link](https://www.spriters-resource.com/)) | Dimensions.com, illustrated database of real-world object measurements and scale references ([link](https://www.dimensions.com/)) | Harry Alisavakis, technical art, shaders and VFX breakdowns ([link](https://halisavakis.com/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -176,7 +177,9 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | So, you want to be a game designer ([youtube](https://www.youtube.com/watch?v=d8EBjqWb5SA)) | The deceptive promise of Iterations in Game Development ([link](https://fekncc.medium.com/the-deceptive-promise-of-iterations-in-game-development-7ce86f6f2a51)) | The Gameplay Room Principle: flexible, cross-genre map design ([link](https://medium.com/my-games-company/the-gameplay-room-principle-flexible-cross-genre-map-design-394ebc7c57d5)) |
 | Open Source licensed tabletop role-playing games and resources ([link](https://thoughtpunks.com/open-source-ttrpg-resources/)) | How built narrative games: tools and pipelines ([link](https://igrir.medium.com/technical-notes-on-implementing-narrative-in-afterlove-ep-344c3ab701fb)) | The Level Design Book ([link](https://book.leveldesignbook.com/)) |
 | Non-hermeneutic material communication of videogame controllers ([link](https://medium.com/@bratsu.scholar/the-controller-made-me-do-it-fd796931abbc)) | Solving the Open World problem ([link](https://iuliu-cosmin-oniscu.medium.com/solving-the-open-world-problem-58426e929f95)) | Game design is simple, actually ([link](https://www.raphkoster.com/2025/11/03/game-design-is-simple-actually/)) |
-| Level design tips for shooters ([link](https://www.linkedin.com/posts/vadzim-khadanovich_leveldesign-gamedesign-level-activity-7392556402235559936-Jnb9/)) | Guide to computer Role-Playing games ([PDF](https://crpgbook.wordpress.com/wp-content/uploads/2023/10/crpg-book-expanded-edition_4.0.pdf)) |  |
+| Level design tips for shooters ([link](https://www.linkedin.com/posts/vadzim-khadanovich_leveldesign-gamedesign-level-activity-7392556402235559936-Jnb9/)) | Guide to computer Role-Playing games ([PDF](https://crpgbook.wordpress.com/wp-content/uploads/2023/10/crpg-book-expanded-edition_4.0.pdf)) | Making difficulty curves in games ([link](https://www.davetech.co.uk/difficultycurves)) |
+| Small game development demos ([link](https://demos.malura.de/)) | Noclip.website, digital museum of playable 3D video game levels in the browser ([link](https://noclip.website/)) | Machinations, interactive game economy and systems diagramming tool ([link](https://machinations.io/)) |
+| Project Horseshoe, annual game design think-tank reports ([link](https://www.projecthorseshoe.com/)) | Masahiro Sakurai on Creating Games ([youtube](https://www.youtube.com/@sora_sakurai_en)) |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -266,7 +269,11 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | GPU Optimization for GameDev ([link](https://gist.github.com/silvesthu/505cf0cbf284bb4b971f6834b8fec93d)) | On shaping light ([link](https://blog.maximeheckel.com/posts/shaping-light-volumetric-lighting-with-post-processing-and-raymarching/)) | A study path for Game Programmers ([link](https://github.com/miloyip/game-programmer)) |
 | Ideal starting point for new Unity projects ([link](https://github.com/SamuelAsherRivello/unity-project-template)) | Learn computer graphics from scratch and for free ([link](https://www.scratchapixel.com/)) | Getting Started tutorial for DirectX Tool Kit ([link](https://github.com/microsoft/DirectXTK/wiki/Getting-Started)) |
 | Procedural generation in games: complete guide to PCG techniques & implementation ([link](https://generalistprogrammer.com/procedural-generation-games)) | Transforms 101 ([link](https://www.slembcke.net/blog/Transforms/)) | Graphics programming resources ([link](https://develop--gpvm-website.netlify.app/resources/)) |
-| Stable player slots and gamepad input reconciliation in browser games ([link](https://indiegamedev.org/articles/playretrohub/keeping-player-slots-stable/)) |  |  |
+| Stable player slots and gamepad input reconciliation in browser games ([link](https://indiegamedev.org/articles/playretrohub/keeping-player-slots-stable/)) | Constructing a good enough color space for skin tones ([link](https://toneyalexander.github.io/inclusive-color-space/)) | Beginner Graphics Programming Study Guide ([link](https://raynmetal.github.io/blog/technical/2026/08/10/self-learning-graphics.html)) |
+| Dirty C optimization secrets for Playdate ([link](https://devforum.play.date/t/dirty-optimization-secrets-c-for-playdate/23011)) | Small game dev demos in C++20/SDL3 ([link](https://github.com/maluramichael/gamedev-snippets)) | 500 lines or less a 3D modeller ([link](https://aosabook.org/en/500L/a-3d-modeller.html)) |
+| The 10 levels of Shader Math ([link](https://fragcoord.xyz/t/tf1bv2g5)) | Game Programming Patterns, free online book on game architecture patterns ([link](https://gameprogrammingpatterns.com/)) | Shadertoy, community shader playground and gallery ([link](https://www.shadertoy.com/)) |
+| Compiler Explorer (Godbolt), inspect generated assembly for code optimization ([link](https://godbolt.org/)) | Freya Holmér, math for game developers, shaders and splines ([youtube](https://www.youtube.com/@FreyaHolmer)) | Sebastian Lague, procedural generation, shaders and coding adventures ([youtube](https://www.youtube.com/@SebastianLague)) |
+| t3ssel8r, procedural animation and rendering techniques ([youtube](https://www.youtube.com/@t3ssel8r)) |  |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -295,7 +302,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | The 'Tunic' audio talk ([youtube](https://www.youtube.com/watch?v=sCIK78OHrIY)) | Targeting Your Audience With the Trailer's Sound Effects ([link](https://www.derek-lieu.com/blog/2024/1/7/targeting-your-audience-with-the-trailers-sound-effects)) | Chaos Theory in game music ([youtube](https://www.youtube.com/watch?v=y7DSWCnGInA)) |
 | How design awesome gun sounds ([youtube](https://www.youtube.com/watch?v=_J56n496u6k)) | Guide for file structure in Game Development ([link](https://medium.com/@sorensaket/guide-for-file-structure-in-game-development-2bcfcadfd218)) | Understanding LucasArts' iMUSE System ([link](https://github.com/meshula/LabMidi/blob/main/LabMuse/imuse-technical.md)) |
 | Using the audio mixer in Unity ([link](https://www.jezner.com/2025/02/04/using-the-audio-mixer-in-unity/)) | Sound and music in Warhammer 40,000: Rogue Trader, an audio director's perspective ([link](https://www.audiokinetic.com/en/blog/wh40k-rogue-trader/)) | Fundamentals and role of sound design in video games ([link](https://medium.com/@vasiliy.ovchinnikov/fundamentals-and-role-of-sound-design-in-video-games-00b847c2c9ef)) |
-| How Brian Eno created Ambient 1: Music for Airports ([link](https://reverbmachine.com/blog/deconstructing-brian-eno-music-for-airports/)) |  |  |
+| How Brian Eno created Ambient 1: Music for Airports ([link](https://reverbmachine.com/blog/deconstructing-brian-eno-music-for-airports/)) | Where to get free sound effects ([link](https://assethoard.com/blog/free-sound-effects-2026)) |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -422,7 +429,8 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Architecture behind our most popular Unity games ([youtube](https://www.youtube.com/watch?v=-TlQAm8IZp4)) | Automating Unity builds with GitHub Actions ([link](https://dev.to/virtualmaker/automating-unity-builds-with-github-actions-1inf)) | Git tips for collaborative Unity development ([link](https://medium.com/@mateovillagomez1995/git-tips-for-collaborative-unity-development-5f4dde3715f9)) |
 | Unit Testing for Unity Developers ([link](https://dev.to/virtualmaker/unit-testing-for-unity-developers-52lp)) | A set of assets for Unity to authenticate users on different platforms with OAuth 2.0 ([link](https://github.com/hippogamesunity/SimpleSignIn)) | Unity Software Engineering Guide ([link](https://github.com/MfaXyz/Unity-Advanced-Engineering-Guide)) |
 | A troubleshooting website for Unity ([link](https://unity.huh.how/)) | UI Toolkit: build a stylized Main Menu from scratch ([link](https://medium.com/@lukeduckett/begin-mastering-unitys-ui-toolkit-build-a-stylized-main-menu-from-scratch-0ea80ec99af0)) | Set up a Jenkins server to build Unity projects ([link](https://github.com/AnhPham/Build-Unity-Projects-with-Jenkins)) |
-| Simple CI/CD using GitHub Actions ([link](https://github.com/Persomatey/unity-package-ci-cd-system-template)) | Unity-MCP, open-source MCP server connecting AI agents (Claude, Cursor, GitHub Copilot, Gemini, and more) to the Unity Editor and runtime, with 100+ built-in tools ([link](https://github.com/IvanMurzak/Unity-MCP)) |  |
+| Simple CI/CD using GitHub Actions ([link](https://github.com/Persomatey/unity-package-ci-cd-system-template)) | Unity-MCP, open-source MCP server connecting AI agents (Claude, Cursor, GitHub Copilot, Gemini, and more) to the Unity Editor and runtime, with 100+ built-in tools ([link](https://github.com/IvanMurzak/Unity-MCP)) | GameCI, open-source CI/CD for Unity projects ([link](https://game.ci/)) |
+| ParrelSync, Unity editor extension for testing multiplayer without building ([link](https://github.com/VeriorPies/ParrelSync)) | Facepunch.Steamworks, C# Steamworks implementation ([link](https://github.com/Facepunch/Facepunch.Steamworks)) |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -499,6 +507,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Free library with 600+ Blender materials ([link](https://blender-materials.org/)) | Efficient game dev: 10 lessons from a full time indie ([youtube](https://www.youtube.com/watch?v=jBZFWHCpFhU)) | Classic postmortem: GoldenEye 007 ([youtube](https://www.youtube.com/watch?v=Z1Fx18cppZk)) |
 | The publishing of Lunistice ([link](https://medium.com/@AGrumpyFox/the-publishing-of-lunistice-post-mortem-64cf9fd53dd5)) | 100 days of Steam sales: analysis ([link](https://medium.com/@simon.nordon/100-days-of-steam-sales-analysis-aa28a183eedf)) | Cozy Space Survivors ([link](https://simonschreibt.de/gat/cozy-space-survivors/#update1)) |
 | Telltale Games' The Walking Dead (2012) ([link](https://www.gamedeveloper.com/design/classic-postmortem-telltale-games-the-walking-dead-2012)) | From $4 million in revenue to $140k in debt running an indie game dev studio ([youtube](https://www.youtube.com/watch?v=c2ZDyKwrUxU)) | Lessons and takeaways: what we learned from our first game ([link](https://medium.com/@abilakoprulu/lessons-and-takeaways-what-we-learned-from-our-first-game-854fd4c04eeb)) |
+| BELTRUNNER, game design postmortem ([link](https://blog.gingerbeardman.com/2026/07/30/beltrunner-game-design-postmortem/)) |  |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -536,7 +545,8 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Free Motion Capture for everyone ([link](https://freemocap.org)) | Set of nice spinners for imgui ([link](https://github.com/dalerank/imspinner)) | Open source alternatives to popular software ([link](https://openalternative.co/)) |
 | Big collection of clean CC0 models ([link](https://www.thebasemesh.com/)) | An open music encyclopedia ([link](https://musicbrainz.org/)) | 50+ packs with 1000's of sounds, free to download and use CC0 ([link](https://signaturesounds.org/)) |
 | Open source icons ([link](https://icon-sets.iconify.design/)) | Online procedural tree generator ([link](https://www.eztree.dev/)) | A curated collection of free and paid 3D resources ([link](https://github.com/devanshutak25/3d-resources)) |
-| Curated CC0 field recordings, long ambiences, and organic foley ([link](https://australwaves.com)) |  |  |
+| Curated CC0 field recordings, long ambiences, and organic foley ([link](https://australwaves.com)) | Poly Haven, CC0 textures, 3D models and HDRIs ([link](https://polyhaven.com/)) | Poly Pizza, free low-poly 3D models ([link](https://poly.pizza/)) |
+| Quaternius, free CC0 low-poly 3D asset packs ([link](https://quaternius.com/)) | Retro 3D Graphics Collection, commercially usable CC0 retro 3D assets ([link](https://github.com/Miziziziz/Retro3DGraphicsCollection)) | 99Sounds, free sound effects and sound design libraries ([link](https://99sounds.org/free-sound-effects/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -553,7 +563,10 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Kanboard, a free and open source Kanban project management software ([link](https://kanboard.org/)) | PixelEditor 2.0 ([link](https://pixieditor.net)) | A collection of color tools ([link](https://fffuel.co/)) |
 | Crocotile3D, a low poly modelling tool ([link](https://crocotile3d.com/)) | AI Game DevTools ([link](https://github.com/Yuan-ManX/ai-game-devtools)) | LUT Maker, a free to use GPU-accelerated LUT generator in your browser ([link](https://o-l-l-i.github.io/lut-maker/)) |
 | Create AI generated normal, displacement and roughness maps ([link](https://github.com/joeyballentine/Material-Map-Generator)) | Mesh2Motion, a FREE & open-source alternative to Mixamo ([link](https://mesh2motion.org/)) | Tenacity, an easy-to-use, cross-platform multi-track audio editor/recorder ([link](https://tenacityaudio.org/)) |
-| Steam wishlist tool ([link](https://howtomarketagame.com/wishlists/)) | MCP-Plugin-dotnet, open-source .NET library/SDK that turns any .NET application into an MCP server (stdio/HTTP transport) ([link](https://github.com/IvanMurzak/MCP-Plugin-dotnet)) |  |
+| Steam wishlist tool ([link](https://howtomarketagame.com/wishlists/)) | MCP-Plugin-dotnet, open-source .NET library/SDK that turns any .NET application into an MCP server (stdio/HTTP transport) ([link](https://github.com/IvanMurzak/MCP-Plugin-dotnet)) | PureRef, stand-alone reference image board for artists ([link](https://www.pureref.com/)) |
+| Aseprite, animated sprite editor and pixel art tool ([link](https://www.aseprite.org/)) | LibreSprite, free and open-source pixel art editor (Aseprite fork) ([link](https://libresprite.github.io/)) | MagicaVoxel, free lightweight voxel art editor and path tracing renderer ([link](https://ephtracy.github.io/)) |
+| NormalMap-Online, browser-based normal, displacement and AO map generator ([link](https://cpetry.github.io/NormalMap-Online/)) | RenderDoc, free MIT stand-alone graphics debugger for Vulkan, D3D and OpenGL ([link](https://renderdoc.org/)) | Piskel, free online pixel art and animated sprite editor ([link](https://www.piskelapp.com/)) |
+| Photopea, free browser-based image editor ([link](https://www.photopea.com/)) | JFXR, browser-based retro sound effect synthesizer ([link](https://jfxr.frozenfractal.com/)) |  |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -649,7 +662,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Steam Q&A summaries ([link](https://steamcommunity.com/groups/steamworks/announcements/detail/4191238396458987548)) | 9 things I learned pitching my game to publishers ([link](https://www.valadria.com/9-things-i-learned-pitching-my-game-to-publishers/)) | Key terminology in Game Publishing ([link](https://medium.com/@klaothongchan/key-terminology-in-game-publishing-141740fb76b8)) |
 | The MOST comprehensive list of indiegame publishers ([link](https://docs.google.com/spreadsheets/d/15AN1I1mB67AJkpMuUUfM5ZUALkQmrvrznnPYO5QbqD0)) | How to create an official developer Steam page ([link](https://piratepr.com/treasure-trove/how-to-create-an-official-developer-steam-page-and-why-you-should/)) | A guide to conquering Asia ([link](https://medium.com/@kkll7952/independent-game-developer-a-guide-to-conquering-asia-02ca7b0b1df1)) |
 | The most underrated way to sell indie games ([youtube](https://www.youtube.com/watch?v=x-YHsSvO_lU)) | Tips on Pitching your indie game to Publishers ([link](https://80.lv/articles/tips-on-pitching-your-indie-game-to-publishers)) | Making money making games ([link](https://playtank.io/2025/05/12/making-money-making-games/)) |
-| Market insights calculator ([link](https://www.guardingpearsoftware.com/calculator/market)) | A Node-Based Forecast tool for game developers ([link](https://gameforecast.app/)) |  |
+| Market insights calculator ([link](https://www.guardingpearsoftware.com/calculator/market)) | A Node-Based Forecast tool for game developers ([link](https://gameforecast.app/)) | SteamDB, database of Steam games, stats, pricing and charts ([link](https://steamdb.info/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
@@ -708,7 +721,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | The cost of doing game dev business ([link](https://medium.com/@morganjaffit/the-cost-of-doing-business-c09cc5cc8728)) | How to stay motivated ([youtube](https://youtu.be/cx2-aN6e69o)) | IP licensing for games ([link](https://gamedevunchained.com/2019/02/04/ip-licensing-for-games-with-jay-powell/)) |
 | Global game developer salaries, 2020 ([link](https://docs.google.com/spreadsheets/d/1cM3_iBGF8IXZfLS5GKvC0-JWh0tS6TVYJJ-HxlguinA)) | Great books for aspiring Game Developers ([link](https://80.lv/articles/80-level-ratings-great-books-for-aspiring-game-developers/)) | How to reach the gaming industry ([link](https://medium.com/@carrillouriel/how-i-got-into-the-game-industry-3b74fccf7a)) |
 | Why (and how) you should stay fit and healthy as a game developer ([link](https://covyne.medium.com/why-and-how-you-should-stay-fit-and-healthy-as-a-game-developer-e0eb34df6d91)) | How to survive as an indie developer in mobile games ([link](https://medium.com/@bartbonte/how-to-survive-as-an-indie-developer-in-mobile-games-bf493347e72f)) | Jonathan Blow on advice for Indie Game Developers ([youtube](https://www.youtube.com/watch?v=S1pP8mQNBLg)) |
-| Game maker toolkit notebook ([link](https://docs.google.com/document/d/1rDIupep9HG7u6rcsQBHnJ2v1J3TL9ZjpfRrM3OME9Xs/edit#heading=h.voxo5dmq0oth)) | A collection of useful links ([link](https://github.com/TheGabmeister/resources)) |  |
+| Game maker toolkit notebook ([link](https://docs.google.com/document/d/1rDIupep9HG7u6rcsQBHnJ2v1J3TL9ZjpfRrM3OME9Xs/edit#heading=h.voxo5dmq0oth)) | A collection of useful links ([link](https://github.com/TheGabmeister/resources)) | GameDevMap, interactive world map of game development studios ([link](https://www.gamedevmap.com/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
