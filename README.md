@@ -690,7 +690,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 
 | | | |
 |---|---|---|
-| Valve hardware statistics ([link](http://store.steampowered.com/hwsurvey)) | Screen resolution stats worldwide ([link](https://gs.statcounter.com/screen-resolution-stats)) |  |
+| Valve hardware statistics ([link](http://store.steampowered.com/hwsurvey)) | Screen resolution stats worldwide ([link](https://gs.statcounter.com/screen-resolution-stats)) | Check whether a PC can run Unity, URP, HDRP or VR projects ([link](https://sivochka.com/canirunUnity/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
