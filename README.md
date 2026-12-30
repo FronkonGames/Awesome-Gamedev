@@ -475,6 +475,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Xenko ([link](http://xenko.com/)) | HaxeFlixel ([link](http://haxeflixel.com/)) | GDevelop ([link](http://compilgames.net/)) |
 | Superpowers ([link](http://superpowers-html5.com/index.en.html)) | Defold ([link](http://www.defold.com/)) | Urho3D ([link](http://urho3d.github.io/)) |
 | SFML ([link](http://www.sfml-dev.org/)) | BGFX, graphics API agnostic ([link](https://github.com/bkaradzic/bgfx)) | Diligent ([link](https://github.com/DiligentGraphics/DiligentEngine)) |
+| Reify, deterministic C++23 3D engine for AI coding agents ([link](https://github.com/reify-engine/reify)) | | |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
