@@ -87,7 +87,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Scene setup for art direction ([link](https://charlesboury.fr/articles/scene-setup-for-art-direction.html)) | A guide for aspiring artists: important skills & things to avoid ([link](https://80.lv/articles/a-guide-for-aspiring-artists-important-skills-things-to-avoid/)) | Art direction: Mastering Foundations ([link](https://www.artstation.com/artwork/AZawX5)) |
 | Easy color theory ([youtube](https://www.youtube.com/watch?v=Qe_m7PdQH2U)) | A large collection of bitmap fonts demoscenes ([link](https://github.com/ianhan/BitmapFonts/)) | Step by step environment creation breakdown in Unity ([link](https://medium.com/@sinitsyndev/step-by-step-environment-creation-breakdown-in-unity-4073f1a73125)) |
 | Making graphics like it's 1993 ([link](https://staniks.github.io/articles/catlantean-3d-blog-1/)) | A catalogue of named colors ([link](https://storiedcolors.com/browse/)) | The Spriters Resource, huge archive of game sprites for reference ([link](https://www.spriters-resource.com/)) |
-| Dimensions.com, illustrated database of real-world object measurements and scale references ([link](https://www.dimensions.com/)) | Harry Alisavakis, technical art, shaders and VFX breakdowns ([link](https://halisavakis.com/)) |  |
+| Dimensions.com, illustrated database of real-world object measurements and scale references ([link](https://www.dimensions.com/)) | Harry Alisavakis, technical art, shaders and VFX breakdowns ([link](https://halisavakis.com/)) | Gamelooks, published games taken apart into interface, characters, maps, light and color, partly free ([link](https://gamelooks.dev)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
