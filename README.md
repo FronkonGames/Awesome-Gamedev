@@ -271,7 +271,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Beginner Graphics Programming Study Guide ([link](https://raynmetal.github.io/blog/technical/2026/08/10/self-learning-graphics.html)) | Dirty C optimization secrets for Playdate ([link](https://devforum.play.date/t/dirty-optimization-secrets-c-for-playdate/23011)) | Small game dev demos in C++20/SDL3 ([link](https://github.com/maluramichael/gamedev-snippets)) |
 | 500 lines or less a 3D modeller ([link](https://aosabook.org/en/500L/a-3d-modeller.html)) | The 10 levels of Shader Math ([link](https://fragcoord.xyz/t/tf1bv2g5)) | Game Programming Patterns, free online book on game architecture patterns ([link](https://gameprogrammingpatterns.com/)) |
 | Shadertoy, community shader playground and gallery ([link](https://www.shadertoy.com/)) | Compiler Explorer (Godbolt), inspect generated assembly for code optimization ([link](https://godbolt.org/)) | Freya Holmér, math for game developers, shaders and splines ([youtube](https://www.youtube.com/@FreyaHolmer)) |
-| Sebastian Lague, procedural generation, shaders and coding adventures ([youtube](https://www.youtube.com/@SebastianLague)) | t3ssel8r, procedural animation and rendering techniques ([youtube](https://www.youtube.com/@t3ssel8r)) |  |
+| Sebastian Lague, procedural generation, shaders and coding adventures ([youtube](https://www.youtube.com/@SebastianLague)) | t3ssel8r, procedural animation and rendering techniques ([youtube](https://www.youtube.com/@t3ssel8r)) | Lumio Lighting, interactive Three.js lighting study comparing 10 moods on one locked 3D scene, MIT ([link](https://blog.lumio.games/lighting/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
