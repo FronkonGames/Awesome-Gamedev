@@ -543,6 +543,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Open source icons ([link](https://icon-sets.iconify.design/)) | Online procedural tree generator ([link](https://www.eztree.dev/)) | A curated collection of free and paid 3D resources ([link](https://github.com/devanshutak25/3d-resources)) |
 | Curated CC0 field recordings, long ambiences, and organic foley ([link](https://australwaves.com)) | Poly Haven, CC0 textures, 3D models and HDRIs ([link](https://polyhaven.com/)) | Poly Pizza, free low-poly 3D models ([link](https://poly.pizza/)) |
 | Quaternius, free CC0 low-poly 3D asset packs ([link](https://quaternius.com/)) | Retro 3D Graphics Collection, commercially usable CC0 retro 3D assets ([link](https://github.com/Miziziziz/Retro3DGraphicsCollection)) | 99Sounds, free sound effects and sound design libraries ([link](https://99sounds.org/free-sound-effects/)) |
+| EveryLandmark, 42 open-source low-poly 3D city landmarks (dual-LOD GLBs) ([link](https://github.com/AlbertAZ1992/every-landmark)) | | |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
