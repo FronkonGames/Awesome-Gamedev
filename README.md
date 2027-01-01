@@ -504,6 +504,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Efficient game dev: 10 lessons from a full time indie ([youtube](https://www.youtube.com/watch?v=jBZFWHCpFhU)) | Classic postmortem: GoldenEye 007 ([youtube](https://www.youtube.com/watch?v=Z1Fx18cppZk)) | The publishing of Lunistice ([link](https://medium.com/@AGrumpyFox/the-publishing-of-lunistice-post-mortem-64cf9fd53dd5)) |
 | 100 days of Steam sales: analysis ([link](https://medium.com/@simon.nordon/100-days-of-steam-sales-analysis-aa28a183eedf)) | Cozy Space Survivors ([link](https://simonschreibt.de/gat/cozy-space-survivors/#update1)) | Telltale Games' The Walking Dead (2012) ([link](https://www.gamedeveloper.com/design/classic-postmortem-telltale-games-the-walking-dead-2012)) |
 | From $4 million in revenue to $140k in debt running an indie game dev studio ([youtube](https://www.youtube.com/watch?v=c2ZDyKwrUxU)) | Lessons and takeaways: what we learned from our first game ([link](https://medium.com/@abilakoprulu/lessons-and-takeaways-what-we-learned-from-our-first-game-854fd4c04eeb)) | BELTRUNNER, game design postmortem ([link](https://blog.gingerbeardman.com/2026/07/30/beltrunner-game-design-postmortem/)) |
+| We Playtested 564 Single-File AI HTML5 Games: The 5 Bugs Every LLM Keeps Making ([link](https://duomika.com/guides/we-audited-564-ai-html5-games)) | | |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
