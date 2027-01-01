@@ -458,7 +458,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 
 | | | |
 |---|---|---|
-| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | Godot-MCP, open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#) ([link](https://github.com/IvanMurzak/Godot-MCP)) |  |
+| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | Godot-MCP, open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#) ([link](https://github.com/IvanMurzak/Godot-MCP)) | Import a GLB room into Godot 4 and test doorway collisions in a playable scene ([link](https://quady3d.com/learn/import-glb-into-godot)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
