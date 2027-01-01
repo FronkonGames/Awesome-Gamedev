@@ -458,7 +458,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 
 | | | |
 |---|---|---|
-| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | Godot-MCP, open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#) ([link](https://github.com/IvanMurzak/Godot-MCP)) |  |
+| Microsoft's introduction to Godot for C# ([link](https://github.com/microsoft/godot-csharp-essentials)) | Godot-MCP, open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#) ([link](https://github.com/IvanMurzak/Godot-MCP)) | Reuse SpriteFrames across character sheets in Godot 4, with a sample project ([link](https://packmysprites.com/godot-spriteframes-multiple-sheets)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
