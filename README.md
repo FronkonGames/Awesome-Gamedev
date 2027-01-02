@@ -562,7 +562,7 @@ Maintained by [Fronkon Games](https://github.com/FronkonGames).
 | Steam wishlist tool ([link](https://howtomarketagame.com/wishlists/)) | MCP-Plugin-dotnet, open-source .NET library/SDK that turns any .NET application into an MCP server (stdio/HTTP transport) ([link](https://github.com/IvanMurzak/MCP-Plugin-dotnet)) | PureRef, stand-alone reference image board for artists ([link](https://www.pureref.com/)) |
 | Aseprite, animated sprite editor and pixel art tool ([link](https://www.aseprite.org/)) | LibreSprite, free and open-source pixel art editor (Aseprite fork) ([link](https://libresprite.github.io/)) | MagicaVoxel, free lightweight voxel art editor and path tracing renderer ([link](https://ephtracy.github.io/)) |
 | NormalMap-Online, browser-based normal, displacement and AO map generator ([link](https://cpetry.github.io/NormalMap-Online/)) | RenderDoc, free MIT stand-alone graphics debugger for Vulkan, D3D and OpenGL ([link](https://renderdoc.org/)) | Piskel, free online pixel art and animated sprite editor ([link](https://www.piskelapp.com/)) |
-| Photopea, free browser-based image editor ([link](https://www.photopea.com/)) | JFXR, browser-based retro sound effect synthesizer ([link](https://jfxr.frozenfractal.com/)) |  |
+| Photopea, free browser-based image editor ([link](https://www.photopea.com/)) | JFXR, browser-based retro sound effect synthesizer ([link](https://jfxr.frozenfractal.com/)) | PromoTakes, browser-based indie game trailer maker for 16:9 Steam and 9:16 Shorts cuts ([link](https://promotakes.com/game-trailer-maker/)) |
 
 **[⬆ back to top ⬆](#Contents)**
 <br>
